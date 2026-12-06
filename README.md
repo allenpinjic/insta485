@@ -5,7 +5,7 @@
 <div align="center">
 <h1 align="center">Instagram Clone</h3>
   <p align="center">
-    An Instagram clone implemented with server-side and clide-side dynamic pages 
+    An Instagram clone implemented with server-side and client-side dynamic pages
   </p>
   <p align="center">
     <strong>EECS 485</strong> <br> September - October 2024
